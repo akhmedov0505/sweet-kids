@@ -33,3 +33,7 @@
 @media(prefers-reduced-motion:reduce){*,*:before,*:after,::view-transition-old(root),::view-transition-new(root){animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
 @media(max-width:359px){.h0 h1{font-size:13vw}}
+/* Media refinements */
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media(prefers-reduced-motion:no-preference){a:has(>img),button:has(>img){transition:box-shadow .32s ease}a:has(>img):hover,button:has(>img):hover{box-shadow:0 9px 25px #15162215}}
+ .tn img{width:82%;margin:clamp(18px,4vw,58px) auto;aspect-ratio:5/6;object-fit:cover;border-radius:49% 51% 45% 55% / 52% 40% 60% 48%}@media(max-width:720px){.tn img{width:68%;margin-bottom:0}}
